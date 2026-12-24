@@ -1,0 +1,9 @@
+[project]
+name = "mistral-cli"
+version = "0.1.0"
+description = "OCR images and scanned PDFs to Markdown with the Mistral API"
+requires-python = ">=3.11"
+dependencies = [
+    "mistralai>=1.0.0",
+    "python-dotenv>=1.0.0",
+]

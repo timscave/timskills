@@ -1,0 +1,12 @@
+# Secrets — never commit the real key
+.env
+references/.env
+
+# uv virtualenv & caches
+.venv/
+references/.venv/
+__pycache__/
+*.pyc
+
+# Default draw output
+gemini-output*.png

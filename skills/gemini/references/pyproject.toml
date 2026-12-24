@@ -1,0 +1,10 @@
+[project]
+name = "gemini-cli"
+version = "0.1.0"
+description = "Read and generate images with the Gemini API"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=1.0.0",
+    "pillow>=10.0.0",
+    "python-dotenv>=1.0.0",
+]

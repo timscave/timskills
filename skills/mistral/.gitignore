@@ -1,0 +1,14 @@
+# Secrets — never commit the real key
+.env
+references/.env
+
+# uv virtualenv & caches
+.venv/
+references/.venv/
+__pycache__/
+*.pyc
+
+# Default OCR output artifacts
+*-images/
+mistral-ocr*.md
+mistral-ocr*.json
