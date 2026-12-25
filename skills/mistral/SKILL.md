@@ -2,7 +2,7 @@
 name: mistral
 description: >-
   OCR images and scanned PDFs into clean Markdown (text, tables, headings) plus any embedded figures, with Mistral's OCR API. Use for "OCR this", "extract the text from this scan / screenshot / photo", "read this receipt / form / invoice / handwriting", or when a local parser returns empty or garbled text because the document has no text layer. For ordinary digital documents (PDF with a text layer, docx, pptx, xlsx, html, csv), try a free offline parser first. Needs a MISTRAL_API_KEY and sends the file to Mistral.
-license: MIT
+license: AGPL-3.0-only
 ---
 
 # mistral: OCR to Markdown

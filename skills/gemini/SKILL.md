@@ -2,7 +2,7 @@
 name: gemini
 description: >-
   Read images and generate images with Google's Gemini API, through one small CLI. Use SEE to understand an image: "ask Gemini what's in this screenshot", "describe this image", "read the text in this image", "caption this", "compare these screenshots". Use DRAW to create or edit one: "generate / draw / create an image of ...", "make an illustration / logo / icon of ...", "edit this image", "use these images as references". Needs a GEMINI_API_KEY and sends the images to Google.
-license: MIT
+license: AGPL-3.0-only
 ---
 
 # gemini: read and generate images

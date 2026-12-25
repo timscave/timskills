@@ -44,4 +44,4 @@ Not mine, and not included here. Install it from its own repo:
 
 ## License
 
-[MIT](LICENSE)
+[AGPL-3.0-only](LICENSE). Copyright (c) 2026 Mouhcine Toumi.
